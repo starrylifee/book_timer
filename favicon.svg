@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#1e3a5f"/><path d="M12 18c6-3 12-3 18 0v30c-6-3-12-3-18 0z" fill="#fff"/><path d="M34 18c6-3 12-3 18 0v30c-6-3-12-3-18 0z" fill="#dbeafe"/><circle cx="46" cy="46" r="11" fill="#f59e0b" stroke="#1e3a5f" stroke-width="3"/><path d="M46 39v7l5 3" fill="none" stroke="#1e3a5f" stroke-width="3" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><rect width="512" height="512" rx="96" fill="#8C4527"/><g data-slug="book-timer" transform="translate(56 56) scale(1.5625)" fill="#FFF6E0"><!-- 북타이머: 펼친 책 위에 선 스톱워치. 스톱워치는 Phosphor Icons timer(MIT) 모양을 줄여 씀 -->
+<path d="M20 150 Q72 132 122 152 V236 Q72 218 20 232 Z M236 150 Q184 132 134 152 V236 Q184 218 236 232 Z" fill="#FFF6E0" stroke="#FFF6E0" stroke-width="8" stroke-linejoin="round"/>
+<circle cx="128" cy="92" r="62" fill="#8C4527"/>
+<rect x="96" y="4" width="64" height="26" rx="13" fill="#8C4527"/>
+<g transform="translate(64 20) scale(0.5)"><path d="M128,40a96,96,0,1,0,96,96A96.11,96.11,0,0,0,128,40Zm45.66,61.66-40,40a8,8,0,0,1-11.32-11.32l40-40a8,8,0,0,1,11.32,11.32ZM96,16a8,8,0,0,1,8-8h48a8,8,0,0,1,0,16H104A8,8,0,0,1,96,16Z" fill="#FFF6E0" transform="translate(0 -16)"/></g></g></svg>
